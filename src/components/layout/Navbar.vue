@@ -7,7 +7,7 @@
         <li><RouterLink to="/about" class="hover:underline">About</RouterLink></li>
         <li><RouterLink to="/contact" class="hover:underline">Contact</RouterLink></li>
         <li>
-          <a href="#" class="inline-flex items-center gap-2 rounded-2xl px-4 py-2 border border-slate-200 hover:shadow-soft">GitHub</a>
+          <a href="https://github.com/show-hey1009/vue-portfolio" class="inline-flex items-center gap-2 rounded-2xl px-4 py-2 border border-slate-200 hover:shadow-soft" target="_blank">GitHub</a>
         </li>
       </ul>
       <button class="md:hidden" @click="menu = !menu" aria-label="メニュー">
